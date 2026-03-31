@@ -1,0 +1,4 @@
+Hello from Chapter 12!
+
+This line comes from an embedded Qt resource (data/message.txt).
+Your C++ code can open ":/data/message.txt" and your QML can load the same URL.
